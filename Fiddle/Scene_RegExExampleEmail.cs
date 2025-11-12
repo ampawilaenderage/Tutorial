@@ -28,7 +28,8 @@ namespace Fiddle
             {
                 Console.Write("Email tester (x für Ende): ");
                 var userInput = Console.ReadLine()??"";
-                if (userInput.Trim().ToLower().Contains("x")) break;
+                if (userInput.Trim().ToLower()=="x") break;
+
                 var matches = Regex.Matches(userInput, pattern);
 
                 // if we not have a match, no email is in the source ... lets check the count!
