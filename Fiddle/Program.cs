@@ -8,6 +8,8 @@ namespace Fiddle
         {
             // entry point
             var scene = new Scene();
+            
+            // das ist die Run..
             return scene.Run(args);
         }
     }
