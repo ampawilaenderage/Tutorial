@@ -6,7 +6,7 @@ namespace Fiddle
     {
         static int Main(String[] args)
         {
-            // entry point to OO....
+            // entry point
             var scene = new Scene();
             return scene.Run(args);
         }
