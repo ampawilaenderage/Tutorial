@@ -1,0 +1,33 @@
+﻿Thema: Kleider -> gut für namespace (kontext)
+
+- KleiderLaden... hat n Waren (in ner Liste)
+
+- Ware (Super base weil alles hat ja wohl einen Preis.. :))
+hat....
+  * Preis (ok)
+  
+  * Groesse (0-elem, s,m,l,xl,xxl) -> enum!
+  * Farbe (Color? default null -> unbekannt)
+  * Rabatiert (in float -> prozentsatz default 1.0f)
+  * Geschlechtspezifisch (0-elem,m,w,d,k) -> enum (ist benamster int)
+- Quengelware ( ist eine spezielle Ware )
+  - Sweets
+  - Alkohol
+- Kleidung (spezielle Ware)
+(Was für Kleidung kenn ich denn...?)
+  * Unterhose
+  * Badehose
+  * Socken
+  * Mütze
+  * Schuhe
+  * ... das is aber viel... hm.... zusammenfassen??
+  
+- Unterwäsche (Klasse)
+- Oberbekleidung (Klasse)
+- Schuhe ( Klasse )
+- Jacken,Hosen
+
+- Funktionskleidung (ist spezielle Kleidung ---> abgeleitet von Kleidung)
+ -> Badebekleidung (spzielle Funktionskleidung)
+ -> Outdoorkleidung (spezielle Funktionskleidung)
+

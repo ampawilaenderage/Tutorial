@@ -1,0 +1,6 @@
+﻿#
+# dont make duplicates
+#
+Product	: Hersteller|Modell|Seriennummer
+Person	: Vorname|Nachname|Geburtstag|Nickname
+Tech	: A|B|C|D|E

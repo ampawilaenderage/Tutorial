@@ -1,0 +1,9 @@
+﻿#;Name;Price;Rabatt-Faktor;
+Kaugummi	,		1.25	, 1.0
+   
+Unterhose	,		15.98	, 0.9
+# Das wird ignoriert weils mit # anfängt die Zeile...
+
+Jägermeister, 120.79, 0.1 
+
+Stoffhund, 23.99, 0.8
