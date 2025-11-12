@@ -53,7 +53,6 @@ namespace OOParserBeispiel
                     //-----------------------------------
                     case 0:
                     {
-                        
                         // switch input sign
                         if (isDigit)
                         {
