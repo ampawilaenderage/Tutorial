@@ -18,7 +18,7 @@ namespace Fiddle
         /// <summary>
         /// let the scene just run - nevertheless what this means
         /// </summary>
-        public static int RunEmailTester()
+        public static int Run()
         {
             int result = 0;
 

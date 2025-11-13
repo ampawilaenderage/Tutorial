@@ -9,7 +9,7 @@ namespace Fiddle
         {
         }
 
-        internal static int RunNumberTester()
+        internal static int Run()
         {
             int result = 0;
             
