@@ -10,7 +10,7 @@ namespace Fiddle
         internal int Run(string[] args)
         {
             int result = 0;
-            Scene_Wechstaben.Run();
+            Scene_XSprache.Run();
             return result;
         }
     }
