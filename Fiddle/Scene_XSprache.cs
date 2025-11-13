@@ -3,6 +3,8 @@ using System.Collections;
 using System.Text.RegularExpressions;
 using System.Linq;
 using System.Text;
+using System.Runtime.CompilerServices;
+using System.Diagnostics;
 
 namespace Fiddle
 {
@@ -25,13 +27,16 @@ namespace Fiddle
 
             var nl = Environment.NewLine;
             var input = "Ich bin da";
+
             var output1 = createXSprache(input,"b","<v>");
-            var output2 = createXSprache(input,"l","<v>w<v>");
-            var output3 = createXSprache(input, "x", "<v>ach<v>");
-            
             Console.WriteLine($"input: {input}{nl}output: {output1}");
+
+            var output2 = createXSprache(input,"l","<v>w<v>");
             Console.WriteLine($"output: {output2}");
+
+            var output3 = createXSprache(input, "x", "<v>ach<v>");
             Console.WriteLine($"output: {output3}");
+            
             Console.WriteLine();
             return result;
         }
