@@ -4,8 +4,8 @@
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <AssemblyVersion>1.2511.13.1</AssemblyVersion>
-    <FileVersion>1.2511.13.1</FileVersion>
+    <AssemblyVersion>1.2511.13.2</AssemblyVersion>
+    <FileVersion>1.2511.13.2</FileVersion>
   </PropertyGroup>
 
 </Project>

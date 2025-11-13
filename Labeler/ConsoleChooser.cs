@@ -1,6 +1,8 @@
 ﻿
 
 
+using System.Security.Cryptography.X509Certificates;
+
 namespace Labeler
 {
     internal class ConsoleChooser
@@ -21,6 +23,8 @@ namespace Labeler
 
         public ConsoleChooser(IEnumerable<string>? lines = null)
         {
+            Action<int> a;
+
             this.init();
             this.SetData(lines);
         }

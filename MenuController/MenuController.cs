@@ -104,10 +104,11 @@
                 if (foundMenupoint != null)
                 {
                     var args = new MenupointEventArgs();
-                    if (this.OnMenuSelected != null)
+                    var handler = this.OnMenuSelected;
+                    if (handler != null)
                     {
                         args.Menupoint = foundMenupoint;
-                        this.OnMenuSelected(this, args);
+                        handler(this, args);
                     }
                     if (!args.Cancel) foundMenupoint.Fire();
                     exiting = foundMenupoint.IsExitMenupoint;

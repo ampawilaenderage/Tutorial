@@ -2,7 +2,14 @@
 {
     public class Menupoint
     {
-        public Menupoint(int nr, string text, string shortcuts, Action? menupointAction = null, bool isExitMenupoint = false)
+        public Menupoint
+            (   
+              int nr
+            , string text
+            , string shortcuts
+            , Action? menupointAction = null
+            , bool isExitMenupoint = false
+            )
         {
             this.Text = text;
             this.Shortcuts = shortcuts;
