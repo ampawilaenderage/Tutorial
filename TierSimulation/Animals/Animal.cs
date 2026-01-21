@@ -13,6 +13,7 @@ namespace TierSimulation.Animals
         public float Speed { get; set; }
         public string Name { get; protected set; }
 
+
         // todo: alda. Ein Tier hat ja wohl keinen Zufallsgenerator als Herz... oder? der gehört hier nicht hin.!!
         protected Random random = new Random();
 

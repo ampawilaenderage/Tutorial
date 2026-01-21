@@ -5,8 +5,8 @@
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <AssemblyVersion>1.2511.11.2</AssemblyVersion>
-    <FileVersion>1.2511.11.2</FileVersion>
+    <AssemblyVersion>1.2512.4.0</AssemblyVersion>
+    <FileVersion>1.2512.4.0</FileVersion>
   </PropertyGroup>
 
   <ItemGroup>

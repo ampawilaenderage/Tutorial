@@ -10,8 +10,8 @@
       For more information, visit https://learn.microsoft.com/dotnet/core/testing/unit-testing-platform-integration-dotnet-test#show-failure-per-test
       -->
     <TestingPlatformShowTestsFailure>true</TestingPlatformShowTestsFailure>
-    <AssemblyVersion>1.2511.11.5</AssemblyVersion>
-    <FileVersion>1.2511.11.5</FileVersion>
+    <AssemblyVersion>1.2512.9.0</AssemblyVersion>
+    <FileVersion>1.2512.9.0</FileVersion>
   </PropertyGroup>
 
   <ItemGroup>

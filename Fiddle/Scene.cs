@@ -1,17 +1,24 @@
 ﻿
+using Fiddle.Animals;
+
 namespace Fiddle
 {
-    internal class Scene
+
+    /// <summary>
+    /// Representant of the Scene ....
+    /// </summary>
+    public class Scene
     {
-        public Scene()
+        /// <summary>
+        /// The Scene Run starts the world
+        /// </summary>
+        public void Run()
         {
+            var c = new Cat("Frisky");
+            var d = new Dog("Fifi");
+            var s = new Snail("Gerry");
+            var e = new Elephant("Rima");
         }
 
-        internal int Run(string[] args)
-        {
-            int result = 0;
-            Scene_XSprache.Run();
-            return result;
-        }
     }
 }

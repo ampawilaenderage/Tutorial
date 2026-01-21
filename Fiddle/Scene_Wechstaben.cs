@@ -9,10 +9,6 @@ namespace Fiddle
 
     internal class Scene_Wechstaben
     {
-        public Scene_Wechstaben()
-        {
-        }
-
         internal static int Run()
         {
             int result = 0;

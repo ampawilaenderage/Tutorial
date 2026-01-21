@@ -10,10 +10,6 @@ namespace Fiddle
 {
     internal class Scene_XSprache
     {
-        public Scene_XSprache()
-        {
-        }
-
         internal static int Run()
         {
             int result = 0;

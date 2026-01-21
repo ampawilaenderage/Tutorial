@@ -9,13 +9,6 @@ namespace Fiddle
     public class Scene_RegExExampleEmail
     {
         /// <summary>
-        /// default constructor
-        /// </summary>
-        public Scene_RegExExampleEmail()
-        {
-        }
-
-        /// <summary>
         /// let the scene just run - nevertheless what this means
         /// </summary>
         public static int Run()

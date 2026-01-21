@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace MyLib.Extensions
 {
-    public static class Akzeptors
+    public static class AkzeptorExtensions
     {
         public static void SimpleParseDoubleString(this string input, out bool error, out bool akzepted, bool akzeptDouble=true)
         {

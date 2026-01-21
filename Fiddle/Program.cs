@@ -1,16 +1,21 @@
-﻿using System.Runtime.CompilerServices;
+﻿using System.ComponentModel;
+using System.Runtime.CompilerServices;
 
 namespace Fiddle
 {
+    /// <summary>
+    /// Our fiddle (testing) program...
+    /// </summary>
     internal class Program
     {
-        static int Main(String[] args)
+        /// <summary>
+        /// Main Entrypoint
+        /// </summary>
+        public static void Main()
         {
-            // entry point
-            var scene = new Scene();
-            
-            // das ist die Run...
-            return scene.Run(args);
+            var s = new Scene(); // das hier ist essenz des INIT's
+            s.Run();
         }
+
     }
 }
