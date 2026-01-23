@@ -9,29 +9,27 @@ namespace Fiddle
     /// </summary>
     public class Scene
     {
+        public Scene() 
+        {
+            this.BerlinerZoo = new Zoo();
+            var cat = new Cat("Frisky");
+            var dog = new Dog("Barky");
+            var snail = new Snail("Gerry");
+            var eleph = new Elephant("Elmi");
+            this.BerlinerZoo.AddAnimal(cat);
+            this.BerlinerZoo.AddAnimal(dog);
+            this.BerlinerZoo.AddAnimal(snail);
+            this.BerlinerZoo.AddAnimal(eleph);
+        }
+
         /// <summary>
         /// The Scene Run starts the world
         /// </summary>
         public void Run()
         {
-            Cat c = new Cat("Frisky");
-            Dog d = new Dog("Fifi");
-            Snail s = new Snail("Gerry");
-            Elephant e = new Elephant("Rima");
-
-            List<IAnimal> zooAnimals = [];
-
-            zooAnimals.Add(c);
-            zooAnimals.Add(d);
-            zooAnimals.Add(s);
-            zooAnimals.Add(e);
-
-            foreach (IAnimal a in zooAnimals)
-            {
-                
-            }
-            
+            this.BerlinerZoo?.ShowAnimals();
         }
 
+        public Zoo? BerlinerZoo { get; private set; } = null;
     }
 }
