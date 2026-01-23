@@ -3,7 +3,7 @@
     /// <summary>
     /// A cat is a special animal
     /// </summary>
-    public class Cat : Animal
+    public class Cat : Animal, IAnimal
     {
         /// <summary>
         /// Cat constructor

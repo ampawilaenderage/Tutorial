@@ -14,10 +14,23 @@ namespace Fiddle
         /// </summary>
         public void Run()
         {
-            var c = new Cat("Frisky");
-            var d = new Dog("Fifi");
-            var s = new Snail("Gerry");
-            var e = new Elephant("Rima");
+            Cat c = new Cat("Frisky");
+            Dog d = new Dog("Fifi");
+            Snail s = new Snail("Gerry");
+            Elephant e = new Elephant("Rima");
+
+            List<IAnimal> zooAnimals = [];
+
+            zooAnimals.Add(c);
+            zooAnimals.Add(d);
+            zooAnimals.Add(s);
+            zooAnimals.Add(e);
+
+            foreach (IAnimal a in zooAnimals)
+            {
+                
+            }
+            
         }
 
     }
