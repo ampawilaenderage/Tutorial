@@ -12,7 +12,7 @@ namespace Store
         /// </summary>
         public ClothesStore()
         {
-            this.waren = new List<Ware>();
+            this.warez = new List<Ware>();
             this.readOutData();
         }
 
@@ -21,7 +21,7 @@ namespace Store
         /// </summary>
         public void Print()
         {
-            foreach (Ware w in this.waren)
+            foreach (Ware w in this.warez)
             {
                 w.Print();
             }
@@ -37,7 +37,7 @@ namespace Store
             var sr = new StreamReader(filename);
 
             // liste leer machen...
-            this.waren.Clear();
+            this.warez.Clear();
             
             // datei auslesen und liste füllen
             bool readoutDone = false;
@@ -60,7 +60,7 @@ namespace Store
                     var rabatt = float.Parse(part[2].Trim(), CultureInfo.GetCultureInfo("en-US"));
 
                     var w = new Ware(name, preis, rabatt);
-                    this.waren.Add(w);
+                    this.warez.Add(w);
                 }
             }
 
@@ -78,7 +78,7 @@ namespace Store
         /// <summary>
         /// private list containing all wares in our store. ( simulating a data-base or a data-store )
         /// </summary>
-        private List<Ware> waren { get; set; }
+        private List<Ware> warez { get; set; }
 
         /// <summary>
         /// let the shop run
