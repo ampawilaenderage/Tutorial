@@ -20,8 +20,16 @@ namespace Fiddle.Animals
         /// <summary>
         /// backing field: name 
         /// </summary>
-        private string? _name;
+        private string stringRepresentation 
+        { 
+            get 
+            {
+                var t = this.GetType();
+                return $"Type: {t.FullName} | Name: {this.Name}";
+            } 
+        }
 
+        private string? _name;
         /// <summary>
         /// Name property
         /// </summary>
@@ -37,5 +45,15 @@ namespace Fiddle.Animals
                 this._name = value;
             }
         }
+
+        /// <summary>
+        /// override ToString - it returns our string representation of an Animal.
+        /// </summary>
+        /// <returns>string representation of the Animal</returns>
+        public override string ToString()
+        {
+            return this.stringRepresentation;
+        }
+
     }
 }

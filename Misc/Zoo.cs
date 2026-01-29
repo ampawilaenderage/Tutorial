@@ -14,7 +14,7 @@ namespace Fiddle
             foreach (Animal a in this.AnimalList)
             {
                 // todo: create an string-info in animal later
-                Console.WriteLine($"Zooanimal: Name={a.Name}");
+                Console.WriteLine($"Zooanimal: Name={a.Name} (vgl. tostring: {a})");
             }
         }
 
