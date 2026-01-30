@@ -4,7 +4,7 @@ using System.Numerics;
 namespace TierSimulation.Animals
 {
     // Basis-Klasse für alle Tiere
-    public abstract class Animal
+    public abstract class Animal : IDisposable
     {
         public Vector2 Position { get; set; }
         public Vector2 Velocity { get; set; }
@@ -12,7 +12,7 @@ namespace TierSimulation.Animals
         public float Radius { get; set; }
         public float Speed { get; set; }
         public string Name { get; protected set; }
-
+        public bool Disposing { get; private set; } = false;
 
         // todo: alda. Ein Tier hat ja wohl keinen Zufallsgenerator als Herz... oder? der gehört hier nicht hin.!!
         protected Random random = new Random();
@@ -31,10 +31,11 @@ namespace TierSimulation.Animals
 
         public virtual void Draw()
         {
-            Raylib.DrawCircleV(Position, Radius, Color);
+            Raylib.DrawCircleV(this.Position, this.Radius, this.Color);
+            
             // Richtungsanzeiger
-            Vector2 direction = Vector2.Normalize(Velocity) * (Radius + 10);
-            Raylib.DrawLineV(Position, Position + direction, Color.White);
+            Vector2 direction = Vector2.Normalize(this.Velocity) * (this.Radius + 10);
+            Raylib.DrawLineV(this.Position, this.Position + direction, Color.White);
 
             // output the name
             Raylib.DrawText(this.Name, (int)this.Position.X - 10, (int)this.Position.Y - (int)this.Radius - 10, 10, Color.White);
@@ -48,17 +49,23 @@ namespace TierSimulation.Animals
 
         protected void BounceOffWalls(int screenWidth, int screenHeight)
         {
-            if (Position.X <= Radius || Position.X >= screenWidth - Radius)
-                Velocity = new Vector2(-Velocity.X, Velocity.Y);
+            if (this.Position.X <= this.Radius || this.Position.X >= screenWidth - this.Radius)
+                this.Velocity = new Vector2(-this.Velocity.X, this.Velocity.Y);
 
-            if (Position.Y <= Radius || Position.Y >= screenHeight - Radius)
-                Velocity = new Vector2(Velocity.X, -Velocity.Y);
+            if (this.Position.Y <= this.Radius || this.Position.Y >= screenHeight - this.Radius)
+                this.Velocity = new Vector2(Velocity.X, -Velocity.Y);
 
             // Position korrigieren falls außerhalb
-            Position = new Vector2(
-                Math.Clamp(Position.X, Radius, screenWidth - Radius),
-                Math.Clamp(Position.Y, Radius, screenHeight - Radius)
+            Position = new Vector2 
+            (
+                Math.Clamp(this.Position.X, this.Radius, screenWidth - this.Radius),
+                Math.Clamp(this.Position.Y, this.Radius, screenHeight - this.Radius)
             );
+        }
+
+        public void Dispose()
+        {
+            this.Disposing = true;
         }
     }
 }

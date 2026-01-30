@@ -62,9 +62,9 @@ namespace TierSimulation
 
         private void drawAllAnimals()
         {
-            foreach (var animal in animals)
+            foreach (var animal in this.animals)
             {
-                animal.Draw();
+                if (animal != null) animal.Draw();
             }
         }
 
@@ -73,8 +73,26 @@ namespace TierSimulation
             // Alle Tiere updaten
             foreach (var animal in this.animals)
             {
-                animal.Update(deltaTime, animals);
+                if (animal != null)
+                {
+                    animal.Update(deltaTime, animals);
+                    if (animal.Disposing)
+                    {
+                        this.killAnimal(animal);
+                    }
+                }
             }
+        }
+
+        /// <summary>
+        /// remove animal out of the scene (list), and set it null, 
+        /// so it can be disposed by the "garbage collector" (sometime he is on the run)
+        /// </summary>
+        /// <param name="animal"></param>
+        private void killAnimal(Animal? animal)
+        {
+            if ( (animal!=null) && animal.Disposing) this.animals.Remove(animal);
+            animal = null;
         }
 
         private void startDrawing()

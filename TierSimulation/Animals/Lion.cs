@@ -52,6 +52,10 @@ namespace TierSimulation.Animals
                 var dp = closestZebra.Position - this.Position;
                 Vector2 directionToZebra = Vector2.Normalize(dp);
                 this.Velocity = directionToZebra * this.Speed;
+
+                // prüfe auf erfolg im jagen // evtl mit kampfsimulation
+                // und ja... ein tier kann sterben... durch z.b angriff. oder durch alterschwäche.
+                // todo: blutige scene muss leider her.
                 
             }
             else
@@ -64,7 +68,7 @@ namespace TierSimulation.Animals
             }
 
             this.Position += this.Velocity * deltaTime;
-            BounceOffWalls(800, 600);
+            this.BounceOffWalls(800, 600);
         }
 
         public override void Draw()
